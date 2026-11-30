@@ -3,6 +3,12 @@
 What changed in MEG-NEN, newest first. Times are Central European Time. Every second reading, comparison and
 decision is kept in `curation/`.
 
+## 2026-11-30 15:40
+- `temperature.csv`, T0159–T0164 (S010, ht-ADH): `T_break_K` 303.15 and `branch` low/high set, because the source
+  fits the regimes 5–30 °C and 30–65 °C separately (second reading of 10 November 2026). The rule 13 coding had
+  left these fields empty because the rows did not state the break. No value or error changed. Record:
+  `curation/2026-11-30_break_S010/`.
+
 ## 2026-11-25 18:10
 - The public history of this repository restarts with this state; the earlier steps are the entries below.
 - Wording only, in three files: `curation/README.md` says what "referees" are; `curation/2026-11-16_rule13_coding/report.md`
