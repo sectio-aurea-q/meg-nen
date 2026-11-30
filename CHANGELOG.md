@@ -3,6 +3,16 @@
 What changed in MEG-NEN, newest first. Times are Central European Time. Every second reading, comparison and
 decision is kept in `curation/`.
 
+## 2026-11-30 17:10
+- New source S071 (Carro et al. 2017, Phys. Chem. Chem. Phys. 19, 28666–28675, doi:10.1039/C7CP05904C): aryl-alcohol
+  oxidase from Pleurotus eryngii, native and the variants Y92F, Y92L and Y92W. 4 enzymes, 4 steps, 20 isotope effects
+  (M0728–M0747) and 6 temperature series (T0176–T0181), from two readings, the second blind, equal in every value.
+  Two differences were settled: the PDB entries of the native enzyme (3FIM;5OC1) and the label of the variant series,
+  where the source contradicts itself (Table 4 caption against text and Fig. 4 legend; `heavy_other` nd). The supporting
+  information was not in hand. Record: `curation/2026-11-30_S071/`.
+- CURATION.md: the counts in rules 10 and 11 now refer to 181 series. The collection holds 747 isotope effects,
+  181 temperature series and 455 rate constants.
+
 ## 2026-11-30 15:40
 - `temperature.csv`, T0159–T0164 (S010, ht-ADH): `T_break_K` 303.15 and `branch` low/high set, because the source
   fits the regimes 5–30 °C and 30–65 °C separately (second reading of 10 November 2026). The rule 13 coding had

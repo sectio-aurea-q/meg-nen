@@ -1,0 +1,5 @@
+step_id,enzyme_id,substrate,donor,acceptor,transfer,status,notes
+AAO_PLEER_WT_PMBA,AAO_PLEER_WT,p-methoxybenzyl alcohol,p-methoxybenzyl alcohol Cα (pro-R hydrogen),FAD N5,hydride,single,the source: FAD abstracts a hydride (pro-R H from Cα) while His502 takes the hydroxyl proton (Scheme 1); flavin reduction in the reductive half-reaction
+AAO_PLEER_Y92F_PMBA,AAO_PLEER_Y92F,p-methoxybenzyl alcohol,p-methoxybenzyl alcohol Cα (pro-R hydrogen),FAD N5,hydride,single,the source: FAD abstracts a hydride (pro-R H from Cα) while His502 takes the hydroxyl proton (Scheme 1); flavin reduction in the reductive half-reaction
+AAO_PLEER_Y92L_PMBA,AAO_PLEER_Y92L,p-methoxybenzyl alcohol,p-methoxybenzyl alcohol Cα (pro-R hydrogen),FAD N5,hydride,single,the source: FAD abstracts a hydride (pro-R H from Cα) while His502 takes the hydroxyl proton (Scheme 1); flavin reduction in the reductive half-reaction
+AAO_PLEER_Y92W_PMBA,AAO_PLEER_Y92W,p-methoxybenzyl alcohol,p-methoxybenzyl alcohol Cα (pro-R hydrogen),FAD N5,hydride,single,the source: FAD abstracts a hydride (pro-R H from Cα) while His502 takes the hydroxyl proton (Scheme 1); flavin reduction in the reductive half-reaction
