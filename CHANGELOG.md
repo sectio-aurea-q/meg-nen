@@ -3,6 +3,18 @@
 What changed in MEG-NEN, newest first. Times are Central European Time. Every second reading, comparison and
 decision is kept in `curation/`.
 
+## 2026-12-01 03:00
+- New source S072 (Basran et al. 2001, J. Biol. Chem. 276, 6234–6242, doi:10.1074/jbc.M008141200): aromatic amine
+  dehydrogenase from Alcaligenes faecalis with dopamine, benzylamine and tryptamine, and methylamine dehydrogenase with
+  ethanolamine. 1 enzyme, 4 steps, 4 isotope effects (M0748–M0751) and 3 temperature series (T0182–T0184), from two
+  readings, the second blind, equal in every value. One difference was settled: for benzylamine and ethanolamine the
+  source prints two ΔH‡ but no difference, so `dEa_kcal` stays empty, as for T0169. The tryptamine value is held at
+  `single` until a person has checked the position of its label. The methylamine column of the source reprints S004 and
+  is not entered. Record: `curation/2026-12-01_S072/`.
+- README: section "Related work" (L. Dong, kie-identifiability).
+- CURATION.md: the counts in rules 10 and 11 now refer to 184 series. The collection holds 751 isotope effects,
+  184 temperature series and 455 rate constants.
+
 ## 2026-11-30 17:10
 - New source S071 (Carro et al. 2017, Phys. Chem. Chem. Phys. 19, 28666–28675, doi:10.1039/C7CP05904C): aryl-alcohol
   oxidase from Pleurotus eryngii, native and the variants Y92F, Y92L and Y92W. 4 enzymes, 4 steps, 20 isotope effects

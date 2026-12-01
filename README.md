@@ -55,6 +55,16 @@ source. It is kept in this repository only to show where the reading list came f
 the data, `tools/validate.py` does not read it, and its numbers should not be used or cited. The reading
 list that replaced it, with checked DOIs, is `sources/first_sources.csv`.
 
+## Related work
+
+- L. Dong, *kie-identifiability*: data, code and verification suite on what competitive H/T and D/T isotope
+  effects identify about enzymatic hydrogen transfer (247 matched H/T and D/T pairs from published sources; not yet
+  peer-reviewed as of November 2026). Zenodo, [doi:10.5281/zenodo.21913975](https://doi.org/10.5281/zenodo.21913975);
+  [github.com/ProfessorDong/kie-identifiability](https://github.com/ProfessorDong/kie-identifiability). Its scope is
+  competitive tritium designs and the Swain–Schaad relation; MEG-NEN covers H/D, H/T and D/T effects on rate
+  constants and Arrhenius parameters and rate constants of both isotopes. Values are not taken from it: every value
+  in MEG-NEN is read from its primary source (CURATION.md, rule 6).
+
 ## License
 
 Curation (`data/`, `sources/`, `curation/` and the documentation): CC BY 4.0, see

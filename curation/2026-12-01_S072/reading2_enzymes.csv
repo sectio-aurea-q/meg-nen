@@ -1,0 +1,2 @@
+enzyme_id,name,ec,organism,uniprot,variant,pdb,status,notes
+AADH_ALCFA_WT,aromatic amine dehydrogenase (AADH),,Alcaligenes faecalis (IFO 14479),,WT,,single,"S072; purified from the organism (ref 30 of S072); TTQ-containing; the source prints no EC number, UniProt accession or PDB entry - EC, UniProt (heavy and light chain) and PDB to be looked up; reading 2 (ai-2) only so far"
