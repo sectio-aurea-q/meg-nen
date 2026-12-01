@@ -1,0 +1,2 @@
+enzyme_id,name,ec,organism,uniprot,variant,pdb,status,notes
+CHO_ARTGO_H99N,choline oxidase (CHO-H99N),,Arthrobacter globiformis,,H99N,,single,"recombinant (pET/codAmg H99N, expressed in E. coli Rosetta(DE3)pLysS), purified with 10 % glycerol; His-99 carries the 8α-N(3)-histidyl linkage to FAD in the wild type, in this variant the FAD is not covalently bound; the source shows only the wild-type structure (PDB 2jbv, Fig. 1); the source prints no EC number or UniProt accession - to be looked up"

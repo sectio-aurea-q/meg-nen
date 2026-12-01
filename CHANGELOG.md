@@ -3,6 +3,19 @@
 What changed in MEG-NEN, newest first. Times are Central European Time. Every second reading, comparison and
 decision is kept in `curation/`.
 
+## 2026-12-01 20:31
+- New source S073 (Quaye et al. 2009, J. Biol. Chem. 284, 16990–16997, doi:10.1074/jbc.M109.003715): choline oxidase
+  from Arthrobacter globiformis, variant H99N, in which the FAD is not covalently bound, with choline. 1 enzyme, 1 step,
+  4 isotope effects (M0752–M0755) and 1 temperature series (T0185), from two readings, the second blind, equal in every
+  value and coded field. The source gives the direction of ΔEa in contradictory ways; it is entered as heavy minus
+  light, which the printed ΔH‡ and the printed isotope effects require. The two steady-state values are pH-independent
+  values (pH 6.5 to 10.5) and carry no pH. The wild-type columns of the source are data from earlier papers and are not
+  entered. The supporting information was not in hand. Record: `curation/2026-12-01_S073/`.
+- CURATION.md: the counts in rules 10 and 11 now refer to 185 series. Rule 11 gave 50 series without a stated range;
+  counted from `data/temperature.csv` there are 48. The count had not followed the entry of 19 November 2026 (19:17),
+  which gave T0133 and T0134 their fitted range. The collection holds 755 isotope effects, 185 temperature series and
+  455 rate constants.
+
 ## 2026-12-01 03:00
 - New source S072 (Basran et al. 2001, J. Biol. Chem. 276, 6234–6242, doi:10.1074/jbc.M008141200): aromatic amine
   dehydrogenase from Alcaligenes faecalis with dopamine, benzylamine and tryptamine, and methylamine dehydrogenase with

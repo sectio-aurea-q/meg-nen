@@ -1,0 +1,2 @@
+step_id,enzyme_id,substrate,donor,acceptor,transfer,status,notes
+CHO_ARTGO_H99N_CHOL,CHO_ARTGO_H99N,choline,choline α-carbon (the alcohol carbon; alkoxide species),FAD N5,hydride,single,first of the two oxidation steps (choline to betaine aldehyde): hydride transfer from the α-carbon of the choline alkoxide to N(5) of the flavin (Scheme 2); the source measures it as the limiting rate of anaerobic flavin reduction (kred) and in the steady state (kcat/Km); kcat is the overall turnover of the four-electron oxidation to glycine betaine
