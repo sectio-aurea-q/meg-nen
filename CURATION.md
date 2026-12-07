@@ -97,13 +97,13 @@
    paper's own equations or definitions where it gives any, otherwise by recomputing the printed
    isotope effect from the printed parameters and seeing which direction reproduces it. Where a paper
    gives neither, the direction is read as heavy minus light, and `notes` record that it was read that
-   way rather than taken from the source, which is the case for 15 of the 195 series.
+   way rather than taken from the source, which is the case for 15 of the 197 series.
    kJ/mol is converted by dividing by 4.184, to four significant figures. `as_printed` keeps the printed
    number with the unit the source printed, so every conversion can be recomputed from the row itself.
 11. **No value without its temperature.** A single-temperature isotope effect is not entered unless
    its source states the temperature at which it was measured; `tools/validate.py` rejects a row
    without one. A temperature series is entered even where its source states no fitted range: `T_min_K`
-   and `T_max_K` are then left empty rather than guessed, which is the case for 48 of the 195 series.
+   and `T_max_K` are then left empty rather than guessed, which is the case for 48 of the 197 series.
 12. **What the ± is (rule added on 12 November 2026).** Every isotope effect and every rate constant carries
    `error_type` and, where known, `n_measurements`. The reporting standard of the field asks for both (Francis and
    Kohen, Perspectives in Science 1, 2014; STRENDA). `error_type` distinguishes two kinds of not knowing:
@@ -145,6 +145,20 @@
    the six differences were settled by the curator and are listed with the reason
    (`curation/2026-11-19_value_origin/`). A row that presents its value as the measured isotope effect and says
    nothing of a further calculation is coded `ratio`; that is a reading of the row, not of the source.
+
+
+15. **Oxygen (rule added on 7 December 2026).** Many enzymes in the collection take molecular oxygen as their second
+   substrate, and for them the oxygen concentration decides whether two numbers belong together: below saturation a
+   reverse commitment can lower an observed isotope effect (S076 measures exactly this). `measurements.csv`,
+   `temperature.csv` and `rates.csv` carry `oxygen` (SCHEMA.md): `saturating`, a fixed concentration in mM (with `~`
+   where the source says about), `air`, `anaerobic`, `nd`, or empty where the row states nothing about oxygen.
+   `tools/validate.py` now matches temperature series with single values, and rate constants with isotope effects, on
+   this field as well, so values at different oxygen conditions are no longer compared. The reason for the rule is
+   that the validator paired the series of S076, measured at saturating oxygen, with values of the same paper at
+   0.07–0.97 mM oxygen. The first coding was made from the rows themselves, by two coders blind to each other, on
+   every row whose text mentions oxygen (151 rows); no source was read again for it. They agreed on 147; the four
+   differences were settled as `nd` (`curation/2026-12-07_rule15_oxygen/`). A row whose text does not mention oxygen
+   is empty, which says only that the row records no oxygen condition, not that none applied.
 
 `tools/validate.py` checks every row before a release. Besides the schema it checks the sign and unit
 convention against the data: where a temperature series and a single-temperature value cover the same

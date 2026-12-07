@@ -1,0 +1,2 @@
+step_id,enzyme_id,substrate,donor,acceptor,transfer,status,notes
+CHO_ARTGO_WT_CHOLINE,CHO_ARTGO_WT,choline,choline α-carbon (as the alkoxide),FAD N5,hydride,single,"S076; first of the two oxidations (choline to betaine aldehyde; Schemes 1 and 3): hydride transfer from the α-carbon of the activated choline alkoxide to N(5) of the flavin (Discussion, step 2 of Scheme 3); measured in the steady state with oxygen as electron acceptor; kcat is the turnover of the whole four-electron oxidation and contains both chemical steps (footnotes 39 and 47)"

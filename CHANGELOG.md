@@ -3,6 +3,19 @@
 What changed in MEG-NEN, newest first. Times are Central European Time. Every second reading, comparison and
 decision is kept in `curation/`.
 
+## 2026-12-07 21:10
+- New rule 15 (CURATION.md, SCHEMA.md): the field `oxygen` in `measurements.csv`, `temperature.csv` and `rates.csv`, and
+  `tools/validate.py` matches series with values, and rate constants with isotope effects, on it. First coding of the
+  151 rows that mention oxygen by two coders blind to each other, 147 agreeing, four settled as `nd`. The sign check
+  now compares 174 pairs (before 181), the rate check 210 (before 211). Record: `curation/2026-12-07_rule15_oxygen/`.
+- New source S076 (Fan and Gadda 2005, J. Am. Chem. Soc. 127, 17954–17961, doi:10.1021/ja0560377): choline oxidase from
+  Arthrobacter globiformis, wild type, with choline. 1 enzyme, 1 step, 12 isotope effects at 0.07–0.97 mM oxygen
+  (M0767–M0778) and 2 temperature series at saturating oxygen (T0196, T0197), from two readings, the second blind,
+  equal in every value. The data from ref. 29 of the source are not entered. Read from a paper copy (interlibrary
+  loan). Record: `curation/2026-12-07_S076/`.
+- CURATION.md: the counts in rules 10 and 11 now refer to 197 series. The collection holds 778 isotope effects,
+  197 temperature series and 461 rate constants.
+
 ## 2026-12-07 20:25
 - New source S075 (Seymour and Klinman 2002, Biochemistry 41, 8747–8758, doi:10.1021/bi020054g): glucose oxidase from
   Aspergillus niger, the wild type and the surface variants Rec320, Degly320, PEG-350 and PEG-5000, with

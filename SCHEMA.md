@@ -53,6 +53,7 @@ acceptor atom. Every isotope effect belongs to one step and comes from one prima
 | `cosolvent` | added cosolvent or viscogen as `<name> <amount>`, e.g. `glycerol 30 %`; empty if none is stated |
 | `heavy_other` | primary effects only: the number of non-transferred atom positions whose isotope differs between the light and the heavy reaction (0 for a single label at the transferred position, 1 for a dideuterated centre such as 11,11-d2 or intramolecular CH2D, 2 for CD3; hydrogen positions only, a remote 14C reporter is not counted; a substrate labelled in all its hydrogens is counted from its formula, 30 for perdeuterated linoleic acid); `nd` if the reading does not allow a count; empty for other effect types. The number counts positions: it says neither how large their contribution is nor its direction (in intramolecular competition the further deuterium is on the light path) |
 | `heavy_solvent` | heavy water as the solvent of both the light and the heavy reaction, where the row says so: `D2O`, or `D2O <amount> %` for a mixture; empty means ordinary water, none stated. Empty also for `solvent` effects and for effects that change substrate and solvent together: there heavy water is the isotope substitution itself and stands in `labelled_position` (CURATION.md rule 13) |
+| `oxygen` | the oxygen condition of the value, as the row states it (CURATION.md rule 15): `saturating` (saturating oxygen, or parameters at infinite oxygen), a fixed concentration in mM, with `~` where the source says about (e.g. `0.25`, `~0.237`), `air` (air-saturated or ambient, no number), `anaerobic` (no oxygen present), `nd` (oxygen is mentioned but the text does not allow a decision); empty where the row says nothing about oxygen |
 | `value_origin` | how the source obtained the printed number (CURATION.md rule 14): `ratio` (the ratio of two quantities measured for the light and the heavy isotope, or a competitive measurement of both in one mixture; each quantity may come from a kinetic fit of the source's own data at that temperature), `corrected` (a measured ratio the source then corrected, for isotopic impurity, deuterium abundance, viscosity, iron content or a statistical factor), `combined` (calculated by the source from other isotope effects or kinetic parameters: Northrop method, Swain–Schaad relation, commitment correction, products of effects), `fit_T` (calculated from the fit of a temperature series and stated at one temperature), `extrapolated` (beyond the measured conditions), `nd` (the reading does not allow a decision). Where two apply, the later step counts; `fit_T` and `extrapolated` count over the others |
 | `doi` | DOI of the primary source |
 | `location` | where the number stands: a table with its row and column where it has them, otherwise the section of the running text, a figure legend, or a page: `Table 1`, `Fig. 3 legend`, `p. 1148`; a value from a table of the supporting information begins with `SI:`, e.g. `SI: Table S2, row 278 K` (CURATION.md rule 4a) |
@@ -76,7 +77,7 @@ mean the same.
 | `AH_AX`, `AH_AX_error` | ratio of the Arrhenius pre-factors as fitted, light over heavy (A_H/A_D for H/D). These are apparent pre-factors: a tunnelling correction, if any, is absorbed in them |
 | `dEa_kcal`, `dEa_error` | E_a(heavy) − E_a(light), in kcal/mol |
 | `Ea_light_kcal`, `Ea_light_error` | E_a of the light isotope, in kcal/mol |
-| `pH`, `conditions`, `pressure_bar`, `cosolvent`, `heavy_other`, `heavy_solvent`, `doi`, `location`, `as_printed`, `extracted_by`, `checked_by`, `status`, `notes` | as above |
+| `pH`, `conditions`, `pressure_bar`, `cosolvent`, `heavy_other`, `heavy_solvent`, `oxygen`, `doi`, `location`, `as_printed`, `extracted_by`, `checked_by`, `status`, `notes` | as above |
 | `T_break_K`, `branch` | where the source fits a broken (biphasic) plot: the break temperature in kelvin and the branch the series belongs to, `high` (above the break) or `low`; both empty otherwise |
 
 ## `rates.csv`: one rate constant at one temperature, for one isotope
@@ -93,7 +94,7 @@ Added on 12 November 2026 (CURATION.md rule 4b). Fields that also occur in `meas
 | `value`, `error` | the rate constant and its ± as printed |
 | `error_type`, `n_measurements` | as in `measurements.csv` |
 | `unit` | the unit as the source states it, written with ASCII exponents, e.g. `s-1`, `M-1 s-1` |
-| `temperature_K`, `pH`, `conditions`, `pressure_bar`, `doi`, `location`, `as_printed`, `extracted_by`, `checked_by`, `status`, `notes` | as above; `pressure_bar` was added on 19 November 2026 and is empty where the source states no pressure |
+| `temperature_K`, `pH`, `conditions`, `pressure_bar`, `oxygen`, `doi`, `location`, `as_printed`, `extracted_by`, `checked_by`, `status`, `notes` | as above; `pressure_bar` was added on 19 November 2026 and is empty where the source states no pressure; `oxygen` was added on 7 December 2026 (rule 15) |
 
 ## Units and derived quantities
 

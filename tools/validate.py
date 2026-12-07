@@ -9,15 +9,15 @@ HEADERS = {
     'enzymes.csv': 'enzyme_id,name,ec,organism,uniprot,variant,pdb,status,notes',
     'steps.csv': 'step_id,enzyme_id,substrate,donor,acceptor,transfer,status,notes',
     'measurements.csv': 'meas_id,step_id,labelled_position,kie_type,isotopes,quantity,method,kind,'
-                        'value,error,error_type,n_measurements,temperature_K,pH,conditions,pressure_bar,cosolvent,heavy_other,heavy_solvent,value_origin,doi,location,as_printed,'
+                        'value,error,error_type,n_measurements,temperature_K,pH,conditions,pressure_bar,cosolvent,heavy_other,heavy_solvent,oxygen,value_origin,doi,location,as_printed,'
                         'extracted_by,checked_by,status,notes',
     'temperature.csv': 'temp_id,step_id,labelled_position,kie_type,isotopes,quantity,method,kind,'
                        'T_min_K,T_max_K,n_temperatures,AH_AX,AH_AX_error,dEa_kcal,dEa_error,'
-                       'Ea_light_kcal,Ea_light_error,pH,conditions,pressure_bar,cosolvent,heavy_other,heavy_solvent,T_break_K,branch,doi,location,'
+                       'Ea_light_kcal,Ea_light_error,pH,conditions,pressure_bar,cosolvent,heavy_other,heavy_solvent,oxygen,T_break_K,branch,doi,location,'
                        'as_printed,'
                        'extracted_by,checked_by,status,notes',
     'rates.csv': 'rate_id,step_id,labelled_position,isotope,quantity,value,error,error_type,n_measurements,unit,temperature_K,pH,'
-                 'conditions,pressure_bar,doi,location,as_printed,extracted_by,checked_by,status,notes',
+                 'conditions,pressure_bar,oxygen,doi,location,as_printed,extracted_by,checked_by,status,notes',
 }
 ALLOWED = {
     'status': {'verified', 'single', 'disputed'},
@@ -34,10 +34,16 @@ ALLOWED = {
 }
 
 errors = []
+OXYGEN = re.compile(r'^(|saturating|air|anaerobic|nd|~?\d+(\.\d+)?)$')
 
 
 def err(table, row, msg):
     errors.append(f'{table} row {row}: {msg}')
+
+
+def oxygen(table, row, r):
+    if not OXYGEN.match(r['oxygen'].strip()):
+        err(table, row, f"oxygen {r['oxygen']!r} must be empty, 'saturating', 'air', 'anaerobic', 'nd' or a concentration in mM (rule 15)")
 
 
 def load(name):
@@ -148,6 +154,7 @@ for name, key in (('measurements.csv', 'meas_id'), ('temperature.csv', 'temp_id'
             err(name, i, f"heavy_solvent {hs!r} must be empty, 'D2O' or 'D2O <amount> %' (rule 13)")
         elif hs and r['kie_type'] == 'solvent':
             err(name, i, 'heavy_solvent stays empty for a solvent effect: there heavy water is the substitution (rule 13)')
+        oxygen(name, i, r)
         if name == 'measurements.csv':
             number(name, i, r, 'value', 0, required=True)
             number(name, i, r, 'error', 0)
@@ -188,7 +195,7 @@ for name, key in (('measurements.csv', 'meas_id'), ('temperature.csv', 'temp_id'
 # at once. Series and value come from different fits, so the test is deliberately loose.
 R_KCAL = 1.98720425e-3  # kcal / (mol K)
 TOLERANCE = 3.0
-MATCH = ('step_id', 'isotopes', 'kie_type', 'quantity', 'method', 'kind', 'doi', 'pressure_bar')
+MATCH = ('step_id', 'isotopes', 'kie_type', 'quantity', 'method', 'kind', 'doi', 'pressure_bar', 'oxygen')
 
 
 def num(value):
@@ -228,6 +235,7 @@ for i, r in enumerate(rates, 2):
     source('rates.csv', i, r)
     number('rates.csv', i, r, 'pH', 0, 14)
     number('rates.csv', i, r, 'pressure_bar', 0, 20000)
+    oxygen('rates.csv', i, r)
     number('rates.csv', i, r, 'value', 0, required=True)
     number('rates.csv', i, r, 'error', 0)
     error_fields('rates.csv', i, r)
@@ -242,7 +250,7 @@ def half_unit(v):
     """Half a unit of the last printed digit of a number, e.g. 0.005 for '0.04' and 0.5 for '128'."""
     v = v.strip()
     return 0.5 * 10 ** -(len(v.split('.')[1]) if '.' in v else 0)
-RATE_KEY = ('step_id', 'quantity', 'pH', 'temperature_K', 'doi', 'pressure_bar')
+RATE_KEY = ('step_id', 'quantity', 'pH', 'temperature_K', 'doi', 'pressure_bar', 'oxygen')
 by_key = {}
 for r in rates:
     by_key.setdefault(tuple(r[f] for f in RATE_KEY), {})[r['isotope']] = (num(r['value']), r['unit'], r['rate_id'], half_unit(r['value']))
