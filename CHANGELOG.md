@@ -3,6 +3,16 @@
 What changed in MEG-NEN, newest first. Times are Central European Time. Every second reading, comparison and
 decision is kept in `curation/`.
 
+## 2026-12-07 20:25
+- New source S075 (Seymour and Klinman 2002, Biochemistry 41, 8747–8758, doi:10.1021/bi020054g): glucose oxidase from
+  Aspergillus niger, the wild type and the surface variants Rec320, Degly320, PEG-350 and PEG-5000, with
+  2-deoxyglucose. 5 enzymes, 5 steps, 5 competitive D/T isotope effects at 33 °C (M0762–M0766) and 9 temperature series
+  of AD/AT (T0187–T0195), from two readings, the second blind, equal in every value. Two differences were settled: the
+  origin of the 33 °C values is `nd`, and the series carry no pH. The rows of earlier studies in Table 2 are not
+  entered. Read from a paper copy (interlibrary loan). Record: `curation/2026-12-07_S075/`.
+- CURATION.md: the counts in rules 10 and 11 now refer to 195 series. The collection holds 766 isotope effects,
+  195 temperature series and 461 rate constants.
+
 ## 2026-12-07 19:55
 - New source S074 (Chowdhury and Banerjee 2000, J. Am. Chem. Soc. 122, 5417–5418, doi:10.1021/ja994302g):
   methylmalonyl-CoA mutase from Propionibacterium shermanii with [CD3]-methylmalonyl-CoA, the Co–C bond homolysis
