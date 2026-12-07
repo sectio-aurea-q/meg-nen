@@ -3,6 +3,17 @@
 What changed in MEG-NEN, newest first. Times are Central European Time. Every second reading, comparison and
 decision is kept in `curation/`.
 
+## 2026-12-07 19:55
+- New source S074 (Chowdhury and Banerjee 2000, J. Am. Chem. Soc. 122, 5417–5418, doi:10.1021/ja994302g):
+  methylmalonyl-CoA mutase from Propionibacterium shermanii with [CD3]-methylmalonyl-CoA, the Co–C bond homolysis
+  coupled to hydrogen atom abstraction. 1 enzyme, 1 step, 6 isotope effects (M0756–M0761), 1 temperature series (T0186)
+  and 6 rate constants of the deuterated substrate (R0456–R0461), from two readings, the second blind, equal in every
+  value. One difference was settled: the ΔΔH‡ printed in the text (5.9 kcal/mol) contradicts the fitted Ea difference
+  and is not entered as a series. The k+2H column reprints earlier data (ref. 6a of the source) and is not entered as
+  rate constants. Read from a paper copy (interlibrary loan). Record: `curation/2026-12-07_S074/`.
+- CURATION.md: the counts in rules 10 and 11 now refer to 186 series. The collection holds 761 isotope effects,
+  186 temperature series and 461 rate constants.
+
 ## 2026-12-01 20:31
 - New source S073 (Quaye et al. 2009, J. Biol. Chem. 284, 16990–16997, doi:10.1074/jbc.M109.003715): choline oxidase
   from Arthrobacter globiformis, variant H99N, in which the FAD is not covalently bound, with choline. 1 enzyme, 1 step,
