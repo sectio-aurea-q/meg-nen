@@ -3,6 +3,16 @@
 What changed in MEG-NEN, newest first. Times are Central European Time. Every second reading, comparison and
 decision is kept in `curation/`.
 
+## 2026-12-08 21:00
+- New source S078 (Kohen, Jonsson and Klinman 1997, Biochemistry 36, 2603–2611, doi:10.1021/bi962492r): glucose oxidase
+  from Aspergillus niger, three glycoforms (136 kDa deglycosylated, 155 kDa wild type, 205 kDa recombinant), with
+  2-deoxyglucose. 2 enzymes and 2 steps added (the wild type is GOX_ASPNG_WT of S075); 7 temperature series of
+  competitive H/T and D/T isotope effects on kcat/KM (T0199–T0205: prefactor ratios from Table 2, 0–45 °C, and one
+  low-temperature fit), from two readings, the second blind, equal in every value. One difference (branch fields of
+  T0205) was settled. Read from a paper copy (interlibrary loan). Record: `curation/2026-12-08_S078/`.
+- CURATION.md: the counts in rules 10 and 11 now refer to 205 series (T0205 has no stated range). The collection
+  holds 784 isotope effects, 205 temperature series and 461 rate constants.
+
 ## 2026-12-08 20:30
 - New source S077 (Whittaker, Ballou and Whittaker 1998, Biochemistry 37, 8426–8436, doi:10.1021/bi980328t): galactose
   oxidase from Dactylium dendroides, wild type, with 1-O-methyl-α-D-galactopyranoside. 1 enzyme, 1 step, 6 isotope

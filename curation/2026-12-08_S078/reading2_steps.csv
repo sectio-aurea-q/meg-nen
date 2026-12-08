@@ -1,0 +1,3 @@
+step_id,enzyme_id,substrate,donor,acceptor,transfer,status,notes
+GOX_ASPNG_REC205_2DG,GOX_ASPNG_REC205,2-deoxyglucose,2-deoxyglucose C1 (anomeric C–H),FAD (atom not named in the pages in hand),unknown,single,In the style of GOX_ASPNG_WT_2DG. Source speaks of C–H bond cleavage with FAD → FADH2 (p. 2603); no transfer type assigned.
+GOX_ASPNG_DEGLY205_2DG,GOX_ASPNG_DEGLY205,2-deoxyglucose,2-deoxyglucose C1 (anomeric C–H),FAD (atom not named in the pages in hand),unknown,single,In the style of GOX_ASPNG_WT_2DG. Source speaks of C–H bond cleavage with FAD → FADH2 (p. 2603); no transfer type assigned.
