@@ -1,0 +1,2 @@
+enzyme_id,name,ec,organism,uniprot,variant,pdb,status,notes
+GAO_DACDE_WT,galactose oxidase,1.1.3.9,Dactylium dendroides (Fusarium spp.),,WT,1GOG,single,"purified from Dactylium dendroides cultures (ATCC 46032, identical to Fusarium spp. strain NRRL 2903) as in ref. 7 of the source and converted to the active form (AGO) with 50 mM K3Fe(CN)6; radical-coupled copper oxidase with a Tyr272–Cys228 cysteinyl-tyrosine radical; the source prints EC 1.1.3.9 and the structure PDB 1GOG (Fig. 1 legend) and no sequence accession, so uniprot stays empty"

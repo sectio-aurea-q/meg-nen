@@ -3,6 +3,18 @@
 What changed in MEG-NEN, newest first. Times are Central European Time. Every second reading, comparison and
 decision is kept in `curation/`.
 
+## 2026-12-08 20:30
+- New source S077 (Whittaker, Ballou and Whittaker 1998, Biochemistry 37, 8426–8436, doi:10.1021/bi980328t): galactose
+  oxidase from Dactylium dendroides, wild type, with 1-O-methyl-α-D-galactopyranoside. 1 enzyme, 1 step, 6 isotope
+  effects at 4 °C (M0779–M0784: anaerobic reduction in H2O and D2O, the solvent effect, steady-state oxygen uptake,
+  enzyme-monitored turnover in D2O and H2O) and 1 temperature series (T0198, 4–45 °C), from two readings, the second
+  blind. The readings agreed on every value both entered; of the values only the second reading entered, two were
+  added and five left out (second estimates from fits, the oxygen half-reaction that the source cannot assign, an
+  approximate value), each with the reason. Read from a paper copy (interlibrary loan). Record:
+  `curation/2026-12-08_S077/`.
+- CURATION.md: the counts in rules 10 and 11 now refer to 198 series. The collection holds 784 isotope effects,
+  198 temperature series and 461 rate constants.
+
 ## 2026-12-07 21:10
 - New rule 15 (CURATION.md, SCHEMA.md): the field `oxygen` in `measurements.csv`, `temperature.csv` and `rates.csv`, and
   `tools/validate.py` matches series with values, and rate constants with isotope effects, on it. First coding of the
