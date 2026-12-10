@@ -1,0 +1,2 @@
+step_id,enzyme_id,substrate,donor,acceptor,transfer,status,notes
+PHM_WT_HIPP,PHM_WT,hippuric acid (N-benzoylglycine),glycine α-carbon C–H of hippuric acid,copper–oxygen species (not named in the source),H_atom,verified,"S079; the source calls the step H• abstraction from the α-carbon of glycine, producing a resonance-stabilized radical (pp. 8194–8195); the acceptor is not named in the two pages"

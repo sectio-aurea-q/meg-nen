@@ -3,6 +3,18 @@
 What changed in MEG-NEN, newest first. Times are Central European Time. Every second reading, comparison and
 decision is kept in `curation/`.
 
+## 2026-12-10 12:40
+- New source S079 (Francisco, Knapp, Blackburn and Klinman 2002, J. Am. Chem. Soc. 124, 8194–8195,
+  doi:10.1021/ja025758s): peptidylglycine α-hydroxylating monooxygenase (PHM), wild type, with hippuric acid. 1 enzyme
+  and 1 step added; intrinsic competitive H/D isotope effects on kcat/KM at 37 and 15 °C and observed noncompetitive
+  isotope effects on kcat at the same temperatures (M0785–M0788), one intrinsic temperature series (T0206: 5–45 °C,
+  AH/AD 5.9 ± 3.2) and two rate constants (R0462, R0463), from two readings, the second blind, equal in every value.
+  Two values of reading 2 were not entered: calculated estimates of the chemical step, and an organism and UniProt
+  entry that the paper does not print (rule 6). Read from a paper copy (interlibrary loan). Record:
+  `curation/2026-12-09_S079/`.
+- CURATION.md: the counts in rules 10 and 11 now refer to 206 series. The collection holds 788 isotope effects,
+  206 temperature series and 463 rate constants.
+
 ## 2026-12-08 21:00
 - New source S078 (Kohen, Jonsson and Klinman 1997, Biochemistry 36, 2603–2611, doi:10.1021/bi962492r): glucose oxidase
   from Aspergillus niger, three glycoforms (136 kDa deglycosylated, 155 kDa wild type, 205 kDa recombinant), with

@@ -1,0 +1,2 @@
+step_id,enzyme_id,substrate,donor,acceptor,transfer,status,notes
+PHM_RAT_WT_HIPP,PHM_RAT_WT,hippuric acid (N-benzoylglycine),hippuric acid glycine alpha-carbon,not stated in source (copper-oxygen species of PHM),H_atom,single,"p. 8194: PHM initiates cleavage ""by H• abstraction from the α-carbon of glycine""; hippuric acid is the substrate used. The acceptor is not named in this communication; the parenthesis is the reader's description, not printed."

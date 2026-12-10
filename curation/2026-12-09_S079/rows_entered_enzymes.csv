@@ -1,0 +1,2 @@
+enzyme_id,name,ec,organism,uniprot,variant,pdb,status,notes
+PHM_WT,peptidylglycine α-hydroxylating monooxygenase,1.14.17.3,not stated,,WT,,verified,"purified from a cell line constructed and provided by R. E. Mains and B. A. Eipper, as described in ref. 26 of the source (Jaron and Blackburn 1999); the pages read name neither the organism nor the construct (catalytic core or full length), so organism is written as not stated and uniprot and pdb are empty; the source prints no EC number (1.14.17.3 is the EC class of PHM, not printed in the source)"
