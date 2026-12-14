@@ -3,6 +3,11 @@
 What changed in MEG-NEN, newest first. Times are Central European Time. Every second reading, comparison and
 decision is kept in `curation/`.
 
+## 2026-12-14 18:30
+- New file `SOURCE_INCONSISTENCIES.md`: the inconsistencies inside the primary sources (and a few between sources)
+  that were found in the two readings and the recomputations, gathered from the curation records up to S081, each
+  with where it stands, the check, how the collection handles it and the record. No row changed.
+
 ## 2026-12-14 17:30
 - New source S081 (Grant and Klinman 1989, Biochemistry 28, 6597–6605, doi:10.1021/bi00442a010): bovine serum amine
   oxidase, wild type, with benzylamine. 1 enzyme and 1 step added; 16 isotope effects (M0835–M0850: competitive

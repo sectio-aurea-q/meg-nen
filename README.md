@@ -22,6 +22,7 @@ in enzymes.
 | `data/rates.csv` | rate constants of the light and the heavy isotope at one temperature (since 12 November 2026) |
 | `sources/` | reading list with checked DOIs |
 | `curation/` | provenance log: each second reading, the comparison of both readings and the decisions taken; the sample check (see `curation/README.md`) |
+| `SOURCE_INCONSISTENCIES.md` | inconsistencies found inside the primary sources while reading them, and how the collection handles each |
 | `CHANGELOG.md` | what changed, with date and time |
 | `TIMESTAMPS.md` | the digest and Bitcoin block of each stamped working archive |
 | `seed/` | the old, unchecked MEG-APSU table, used only to find papers; not part of the data |
