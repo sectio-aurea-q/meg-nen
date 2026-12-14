@@ -3,6 +3,24 @@
 What changed in MEG-NEN, newest first. Times are Central European Time. Every second reading, comparison and
 decision is kept in `curation/`.
 
+## 2026-12-14 16:30
+- New source S080 (Jonsson, Edmondson and Klinman 1994, Biochemistry 33, 14871–14878, doi:10.1021/bi00253a026):
+  monoamine oxidase B from bovine liver, wild type, with p-methoxybenzylamine. 1 enzyme and 1 step added; 46 isotope
+  effects (M0789–M0834: competitive primary and secondary H/T and D/T effects on kcat/KM at pH 7.5, 2–43 °C, Table 1,
+  and at pH 6.1, 10–43 °C, Table 3; noncompetitive H/D effects on Vapp and Vmax/KM at pH 6.0, 7.5 and 9.0, Table 2)
+  and 5 temperature series at pH 6.1 (T0207–T0211: primary AH/AT 0.13 ± 0.03 and AD/AT 0.52 ± 0.05, secondary
+  AH/AT 0.77 ± 0.15 and AD/AT 0.92 ± 0.04, and the H/D difference in Ea that the source calculates from them), from
+  two readings, the second blind, equal in every value. Four differences (enzyme id, wording of the acceptor, notation
+  of the oxygen concentration, heavy_other of T0211) were settled. Read from a paper copy (interlibrary loan).
+  Record: `curation/2026-12-14_S080/`.
+- CURATION.md: the counts in rules 10 and 11 now refer to 211 series. The collection holds 834 isotope effects,
+  211 temperature series and 463 rate constants.
+
+## 2026-12-10 15:00
+- CURATION.md: new rule 16 (scope). The collection holds measurements on enzyme-catalysed hydrogen-transfer steps
+  and nothing else; data of another kind are kept in their own repository, which cites a fixed version of MEG-NEN.
+- tools/validate.py: rejects any file in `data/` other than the five tables and `LICENSE.md` (rule 16). No row changed.
+
 ## 2026-12-10 12:40
 - New source S079 (Francisco, Knapp, Blackburn and Klinman 2002, J. Am. Chem. Soc. 124, 8194–8195,
   doi:10.1021/ja025758s): peptidylglycine α-hydroxylating monooxygenase (PHM), wild type, with hippuric acid. 1 enzyme

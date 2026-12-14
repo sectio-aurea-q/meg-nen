@@ -273,6 +273,11 @@ for m in tables['measurements.csv']:
     if not (lo / kie - 1 <= RATE_TOLERANCE and hi / kie - 1 >= -RATE_TOLERANCE):
         err('rates.csv', 0, f'{il}/{ih} = {kl / kh:.3g}, but {m["meas_id"]} prints {kie:.3g}')
 
+# Rule 16: data/ holds the five tables and the licence, nothing else.
+DATA_FILES = set(HEADERS) | {'LICENSE.md'}
+for extra in sorted(p.name for p in (ROOT / 'data').iterdir() if p.name not in DATA_FILES and not p.name.startswith('.')):
+    err(extra, 0, 'file is not one of the five tables or LICENSE.md (rule 16)')
+
 if errors:
     print('\n'.join(errors))
     print(f'\n{len(errors)} problem(s)')

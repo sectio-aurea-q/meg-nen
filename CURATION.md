@@ -97,13 +97,13 @@
    paper's own equations or definitions where it gives any, otherwise by recomputing the printed
    isotope effect from the printed parameters and seeing which direction reproduces it. Where a paper
    gives neither, the direction is read as heavy minus light, and `notes` record that it was read that
-   way rather than taken from the source, which is the case for 15 of the 206 series.
+   way rather than taken from the source, which is the case for 15 of the 211 series.
    kJ/mol is converted by dividing by 4.184, to four significant figures. `as_printed` keeps the printed
    number with the unit the source printed, so every conversion can be recomputed from the row itself.
 11. **No value without its temperature.** A single-temperature isotope effect is not entered unless
    its source states the temperature at which it was measured; `tools/validate.py` rejects a row
    without one. A temperature series is entered even where its source states no fitted range: `T_min_K`
-   and `T_max_K` are then left empty rather than guessed, which is the case for 49 of the 206 series.
+   and `T_max_K` are then left empty rather than guessed, which is the case for 49 of the 211 series.
 12. **What the ± is (rule added on 12 November 2026).** Every isotope effect and every rate constant carries
    `error_type` and, where known, `n_measurements`. The reporting standard of the field asks for both (Francis and
    Kohen, Perspectives in Science 1, 2014; STRENDA). `error_type` distinguishes two kinds of not knowing:
@@ -159,6 +159,15 @@
    every row whose text mentions oxygen (151 rows); no source was read again for it. They agreed on 147; the four
    differences were settled as `nd` (`curation/2026-12-07_rule15_oxygen/`). A row whose text does not mention oxygen
    is empty, which says only that the row records no oxygen condition, not that none applied.
+
+16. **Scope (rule added on 10 December 2026).** The collection holds measurements made on enzyme-catalysed
+   hydrogen-transfer steps, as rules 4 and 4b describe, and nothing else. Data that are not measured on such a step,
+   such as isotope ratios in plant or tree material, climate or water records, or the output of a model, are not
+   entered in `data/`, neither in a column of the five tables nor in a file of their own. Work that combines such data
+   with this collection keeps them in its own repository and cites a fixed version of MEG-NEN by DOI or commit. The
+   reason for the rule is that an analysis of the collection must be able to rely on every row being of the same kind,
+   and on a split of the collection made for such an analysis not being touched by data of another kind.
+   `tools/validate.py` rejects any file in `data/` other than the five tables and `LICENSE.md`.
 
 `tools/validate.py` checks every row before a release. Besides the schema it checks the sign and unit
 convention against the data: where a temperature series and a single-temperature value cover the same
