@@ -3,6 +3,18 @@
 What changed in MEG-NEN, newest first. Times are Central European Time. Every second reading, comparison and
 decision is kept in `curation/`.
 
+## 2026-12-14 17:30
+- New source S081 (Grant and Klinman 1989, Biochemistry 28, 6597–6605, doi:10.1021/bi00442a010): bovine serum amine
+  oxidase, wild type, with benzylamine. 1 enzyme and 1 step added; 16 isotope effects (M0835–M0850: competitive
+  primary and secondary H/T and D/T effects on V/K at 25 °C, pH 8.5, Tables I and II; stopped-flow H/D effects at
+  0–45 °C and the steady-state H/D effects the source calculates from the tritium effects, Table IV) and 4
+  temperature series (T0212–T0215, Table III, 0–45 °C: primary AH/AT 0.12 ± 0.04 and AD/AT 0.51 ± 0.10, secondary
+  AH/AT 0.81 ± 0.05 and AD/AT 1.02 ± 0.06), from two readings, the second blind, equal in every value. One series of
+  the first reading (the H/D difference in Ea, which the source prints as 10.6 and as 9.7 kJ/mol) was not entered.
+  Read from a paper copy (interlibrary loan). Record: `curation/2026-12-14_S081/`.
+- CURATION.md: the counts in rules 10 and 11 now refer to 215 series. The collection holds 850 isotope effects,
+  215 temperature series and 463 rate constants.
+
 ## 2026-12-14 16:30
 - New source S080 (Jonsson, Edmondson and Klinman 1994, Biochemistry 33, 14871–14878, doi:10.1021/bi00253a026):
   monoamine oxidase B from bovine liver, wild type, with p-methoxybenzylamine. 1 enzyme and 1 step added; 46 isotope
