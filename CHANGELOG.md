@@ -3,6 +3,14 @@
 What changed in MEG-NEN, newest first. Times are Central European Time. Every second reading, comparison and
 decision is kept in `curation/`.
 
+## 2026-12-15 10:45
+- README: new sections "At a glance" (what the collection contains, state of 14 December 2026) and "How to use"
+  (download, how the tables fit together, a Python example with its output, what to look at before comparing
+  numbers, how to check a number, how to report an error); the status line now says that the data are usable
+  and that there is no numbered release yet.
+- New `tools/summary.py` (prints the current figures; standard library only) and `examples/quickstart.py`
+  (loads the tables and answers two example questions; needs pandas). No row changed.
+
 ## 2026-12-14 18:30
 - New file `SOURCE_INCONSISTENCIES.md`: the inconsistencies inside the primary sources (and a few between sources)
   that were found in the two readings and the recomputations, gathered from the curation records up to S081, each
