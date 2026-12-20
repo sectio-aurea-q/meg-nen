@@ -3,6 +3,18 @@
 What changed in MEG-NEN, newest first. Times are Central European Time. Every second reading, comparison and
 decision is kept in `curation/`.
 
+## 2026-12-20 20:00
+- New source S083 (Lans et al. 2010, J. Phys. Chem. B 114, 3368–3379, doi:10.1021/jp912034m): ferredoxin-NADP+
+  reductase of Anabaena, variant Tyr303Ser, reduction by NADPH and NADPD in the stopped flow. 1 enzyme and 1 step
+  added; 1 isotope effect (M0857: observed H/D effect at 279 K, printed "∼10") and 1 temperature series (T0222,
+  278.35–290.35 K: AH/AD 12.51, Ea(H) 10.73 and Ea(D) 10.68 kcal/mol, no errors printed), from two readings, the
+  second blind, equal in every value. The calculated rate constants and isotope effects of the paper are not
+  entered. Read from a paper copy (interlibrary loan). Record: `curation/2026-12-20_S083/`.
+- SOURCE_INCONSISTENCIES.md: two items of S083 added.
+- CURATION.md: the counts in rules 10 and 11 now refer to 222 series. README "At a glance" updated: the collection
+  holds 150 enzyme entries, 189 steps, 857 isotope effects, 222 temperature series, 465 rate constants and 80
+  primary sources.
+
 ## 2026-12-20 19:00
 - New source S082 (Sánchez-Azqueta et al. 2014, Biochim. Biophys. Acta 1837, 1730–1738,
   doi:10.1016/j.bbabio.2014.06.003): ferredoxin-NADP+ reductases of the plastidic type (pea, wild type and the

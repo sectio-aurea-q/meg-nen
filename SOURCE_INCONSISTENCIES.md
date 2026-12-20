@@ -467,6 +467,8 @@ Listed for completeness; in each case the collection holds the unrounded or the 
 | S082 | Table 2, row PsC266A | EaD − EaH from the printed Ea 10.6 − 9.3 = 1.3; ΔEa printed 1.4 ± 0.04 | entered as printed (T0220) | as above |
 | S082 | Table 2, row PsC266AL268A | the printed AH/AD 0.99 and ΔEa 0.6 give a KIE of 2.9 at 5.3 °C; printed 4.3 ± 1.0 | entered as printed (M0856, T0221) | as above |
 | S082 | Methods against Table 2 | errors of kobsHT and kobsDT "estimated below ±10%"; Table 2 prints 38.6 ± 5.9 s−1 and 0.38 ± 0.06 s−1 | error_type not_stated (M0851–M0856) | as above |
+| S083 Lans et al. 2010 | section 4.3 | H/D effect "∼10" at 279 K and 11.6 for 278.35–290.35 K, a range that contains 279 K | "∼10" entered at 279 K (M0857); 11.6 quoted in notes of T0222 | `2026-12-20_S083/` |
+| S083 | section 4.3 | AH/AD from the printed prefactors 4.40 × 10^10 / 3.51 × 10^9 = 12.54; printed 12.51 | entered as printed (T0222) | as above |
 
 ## B. Labels, notation and sign conventions
 
@@ -552,4 +554,4 @@ Slips that affect neither a number nor a convention (misspelled variant or organ
 unbalanced brackets, duplicated or misdated references, stray manuscript sentences) are recorded in the individual
 reports and are not listed here; neither are differences between a source and external databases (UniProt, RCSB).
 
-Status: compiled on 14 December 2026 from the curation records up to S081; S082 added on 20 December 2026.
+Status: compiled on 14 December 2026 from the curation records up to S081; S082 and S083 added on 20 December 2026.
