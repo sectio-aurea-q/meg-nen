@@ -7,29 +7,29 @@ source. It is the data basis of
 deciding from open data and stated rules what the measurements say about hydrogen tunnelling
 in enzymes.
 
-**Status:** usable now and still growing. Every row passes the validation script on each change, and 846 of
-the 850 isotope effects are verified by two readings. There is no numbered release yet: if you use the data, give
+**Status:** usable now and still growing. Every row passes the validation script on each change, and 852 of
+the 856 isotope effects are verified by two readings. There is no numbered release yet: if you use the data, give
 the date or the commit you used. The data note, in all its versions, is
 [doi:10.5281/zenodo.24116484](https://doi.org/10.5281/zenodo.24116484); version 1 describes the state of
 10 November 2026.
 
 ## At a glance
 
-State of 14 December 2026. `python3 tools/summary.py` prints the current figures.
+State of 20 December 2026. `python3 tools/summary.py` prints the current figures.
 
 | | number | detail |
 |---|---|---|
-| enzyme entries | 143 | 46 wild type, 97 variants and other forms (mutants, isotopically heavy enzymes, glycoforms) |
-| hydrogen-transfer steps | 182 | 80 hydride, 39 hydrogen atom, 29 proton-coupled electron transfer, 25 proton, 9 not assigned |
-| isotope effects at one temperature | 850 | 648 H/D, 106 H/T, 96 D/T; 765 primary, 47 secondary, 33 solvent, 5 other; 708 observed, 142 intrinsic; 0 to 80 °C |
-| temperature series | 215 | 133 H/D, 55 H/T, 27 D/T; isotope effect on the Arrhenius prefactor and difference of activation energies |
-| rate constants | 463 | light and heavy isotope at one temperature |
-| primary sources | 78 | each value with DOI, place in the source and the number as printed |
+| enzyme entries | 149 | 49 wild type, 100 variants and other forms (mutants, isotopically heavy enzymes, glycoforms) |
+| hydrogen-transfer steps | 188 | 86 hydride, 39 hydrogen atom, 29 proton-coupled electron transfer, 25 proton, 9 not assigned |
+| isotope effects at one temperature | 856 | 654 H/D, 106 H/T, 96 D/T; 771 primary, 47 secondary, 33 solvent, 5 other; 714 observed, 142 intrinsic; 0 to 80 °C |
+| temperature series | 221 | 139 H/D, 55 H/T, 27 D/T; isotope effect on the Arrhenius prefactor and difference of activation energies |
+| rate constants | 465 | light and heavy isotope at one temperature |
+| primary sources | 79 | each value with DOI, place in the source and the number as printed |
 
 Among the enzymes: soybean and other lipoxygenases, dihydrofolate reductases, thymidylate synthases, alcohol
 dehydrogenases, morphinone and PETN reductase, aromatic amine and methylamine dehydrogenase, cytochromes P450,
 aromatic amino acid hydroxylases, formate dehydrogenase, glucose, choline, galactose and aryl-alcohol oxidase,
-copper amine oxidase, monoamine oxidase B, peptidylglycine monooxygenase, methylmalonyl-CoA mutase.
+copper amine oxidase, monoamine oxidase B, peptidylglycine monooxygenase, ferredoxin-NADP+ reductases, methylmalonyl-CoA mutase.
 
 ## Contents
 

@@ -463,6 +463,10 @@ Listed for completeness; in each case the collection holds the unrounded or the 
 | S065 Rapp and Nidetzky 2022 | Table 1 against SI Table S1, 60 °C | 4.30 ± 0.30 and 4.29 ± 0.28 | Table 1 value entered (M0267) | `2026-11-21_si_values_S052_S065/` |
 | S071 Carro et al. 2017 | Table 1, native kcat | EaD − EaH from the printed Ea 16.2 − 6.4 = 9.8; ΔEa printed 9.9 | entered as printed (T0176) | `2026-11-30_S071/` |
 | S080 Jonsson et al. 1994 | Results against Table 1, 25 °C | "21.4 ± 0.8" and 21.43 ± 0.81 | table value entered (M0793) | `2026-12-14_S080/` |
+| S082 Sánchez-Azqueta et al. 2014 | Table 2, row EcFPR | AH/AD from the printed prefactors 2.4 × 10^13 / 1.3 × 10^11 = 185; printed 150 ± 47 (also 150 in the text) | entered as printed (T0218) | `2026-12-20_S082/` |
+| S082 | Table 2, row PsC266A | EaD − EaH from the printed Ea 10.6 − 9.3 = 1.3; ΔEa printed 1.4 ± 0.04 | entered as printed (T0220) | as above |
+| S082 | Table 2, row PsC266AL268A | the printed AH/AD 0.99 and ΔEa 0.6 give a KIE of 2.9 at 5.3 °C; printed 4.3 ± 1.0 | entered as printed (M0856, T0221) | as above |
+| S082 | Methods against Table 2 | errors of kobsHT and kobsDT "estimated below ±10%"; Table 2 prints 38.6 ± 5.9 s−1 and 0.38 ± 0.06 s−1 | error_type not_stated (M0851–M0856) | as above |
 
 ## B. Labels, notation and sign conventions
 
@@ -548,4 +552,4 @@ Slips that affect neither a number nor a convention (misspelled variant or organ
 unbalanced brackets, duplicated or misdated references, stray manuscript sentences) are recorded in the individual
 reports and are not listed here; neither are differences between a source and external databases (UniProt, RCSB).
 
-Status: compiled on 14 December 2026 from the curation records up to S081.
+Status: compiled on 14 December 2026 from the curation records up to S081; S082 added on 20 December 2026.

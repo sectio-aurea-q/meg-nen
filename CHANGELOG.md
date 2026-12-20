@@ -3,6 +3,22 @@
 What changed in MEG-NEN, newest first. Times are Central European Time. Every second reading, comparison and
 decision is kept in `curation/`.
 
+## 2026-12-20 19:00
+- New source S082 (Sánchez-Azqueta et al. 2014, Biochim. Biophys. Acta 1837, 1730–1738,
+  doi:10.1016/j.bbabio.2014.06.003): ferredoxin-NADP+ reductases of the plastidic type (pea, wild type and the
+  variants L268V, C266A and C266A/L268A) and of the bacterial type (Xanthomonas axonopodis pv. citri, Escherichia
+  coli), reduction by NADPH and NADPD in the stopped flow. 6 enzymes and 6 steps added; 6 isotope effects
+  (M0851–M0856: observed H/D effects at 5.3 °C, pH 8.0, Table 2), 6 temperature series (T0216–T0221, 5.3–17.3 °C:
+  AH/AD from 0.04 ± 0.01 for the pea enzyme to 150 ± 47 for the E. coli enzyme, with EaD − EaH and EaH) and 2 rate
+  constants (R0464, R0465: limiting kHT of the Xanthomonas enzyme at 6 and 25 °C), from two readings, the second
+  blind, equal in every value. The row of the Anabaena enzyme, which the source attributes to earlier work, and the
+  two variants without measurable reduction by NADPD were not entered. Read from a paper copy (interlibrary loan).
+  Record: `curation/2026-12-20_S082/`.
+- SOURCE_INCONSISTENCIES.md: four items of S082 added.
+- CURATION.md: the counts in rules 10 and 11 now refer to 221 series. README "At a glance" updated: the collection
+  holds 149 enzyme entries, 188 steps, 856 isotope effects, 221 temperature series, 465 rate constants and 79
+  primary sources.
+
 ## 2026-12-15 10:45
 - README: new sections "At a glance" (what the collection contains, state of 14 December 2026) and "How to use"
   (download, how the tables fit together, a Python example with its output, what to look at before comparing
