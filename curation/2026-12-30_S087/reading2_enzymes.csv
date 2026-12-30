@@ -1,0 +1,2 @@
+enzyme_id,name,ec,organism,uniprot,variant,pdb,status,notes
+TIM_WT,triosephosphate isomerase,,not stated,,WT,,single,"S087, reading 2 (ai-2), not checked by the other reading; the four pages print neither organism nor tissue of the isomerase: ""Enzymes, substrates, cofactors, and other materials were as specified by Herlihy et al. (1976)"" (p. 5617), which was not read; organism therefore written as not stated, uniprot and pdb empty; no EC number is printed and none is supplied from memory (rule 6); the only species named on the pages is rabbit muscle, for pyruvate kinase"

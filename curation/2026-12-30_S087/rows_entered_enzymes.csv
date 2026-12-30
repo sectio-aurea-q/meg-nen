@@ -1,0 +1,2 @@
+enzyme_id,name,ec,organism,uniprot,variant,pdb,status,notes
+TIM_S087_WT,triosephosphate isomerase (TIM),,,,WT,,verified,"S087; the four pages of the source print neither organism nor tissue of the isomerase: ""Enzymes, substrates, cofactors, and other materials were as specified by Herlihy et al. (1976)"" (p. 5617), a paper of the same series that has not been read; organism, EC number, accession and PDB entry are therefore empty (rule 6) until that paper is read; taken as wild type (the source does not say so)"

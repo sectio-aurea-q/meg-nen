@@ -3,6 +3,21 @@
 What changed in MEG-NEN, newest first. Times are Central European Time. Every second reading, comparison and
 decision is kept in `curation/`.
 
+## 2026-12-30 20:15
+- New source S087 (Leadlay, Albery, Knowles 1976, Biochemistry 15, 5617–5620, doi:10.1021/bi00670a029): triosephosphate
+  isomerase with dihydroxyacetone phosphate and D-glyceraldehyde 3-phosphate, 30 °C, pH 7.5. 1 enzyme and 2 steps added;
+  4 isotope effects from Table I (M0861–M0864): on kcat 3.0 ± 0.5 and on kcat/KM 2.9 ± 0.25 with
+  [1(R)-2H]dihydroxyacetone phosphate, on kcat 1.01 ± 0.25 and on kcat/KM 1.15 ± 0.14 with D-[2-2H]glyceraldehyde
+  3-phosphate. Two readings, the second blind; one digit left open on the first photograph was settled by both readers
+  on a close-up. The organism of the enzyme is not printed on the pages and is left empty. Read from a paper copy
+  (interlibrary loan). Record: `curation/2026-12-30_S087/`.
+- Source S086 (Canellas and Cleland 1991, Biochemistry 30, 8871–8876, glyceraldehyde-3-phosphate dehydrogenase) was read
+  twice, the second reading blind, and yields no row: the source states no temperature for its kinetic isotope effects
+  (rule 11). It is not listed among the sources; the readings are kept by the author.
+- SOURCE_INCONSISTENCIES.md: two items of S087 added.
+- README "At a glance" updated: the collection holds 153 enzyme entries, 194 steps, 864 isotope effects, 222 temperature
+  series, 465 rate constants and 83 primary sources.
+
 ## 2026-12-30 17:30
 - New source S084 (Malaisse et al. 1990, Mol. Cell. Biochem. 93, 153–165, doi:10.1007/BF00226187): phosphoglucoisomerase
   of yeast with D-glucose 6-phosphate. 1 enzyme and 1 step added; 1 isotope effect (M0860), the first row entered under

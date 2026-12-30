@@ -474,6 +474,8 @@ Listed for completeness; in each case the collection holds the unrounded or the 
 | S085 | p. 5940 against Table II footnote c | activity assay at pH 7.6; steady-state parameters and all later experiments at pH 7.5 | pH 7.5 entered (M0858, M0859) | as above |
 | S084 Malaisse et al. 1990 | Table 2 against Table 1 and methods | 0.23 for the tritiated ester stands under "Vmax (relative)"; it comes from velocities at one substrate concentration (10 µM; Km 0.44 mM) | not entered | `2026-12-30_S084/` |
 | S084 | pp. 158, 163, 164 | tritium loss to water in H2O given as 48.9 % (from 51.1 %), "49%" and "at least 47%" | not entered | as above |
+| S087 Leadlay et al. 1976 | Results text (p. 5618) against Table I | kcatH/kcatD for dihydroxyacetone phosphate is 2.9 ± 0.1 in the text and 3.0 ± 0.5 (A4/A2) in the table; both are called means of two determinations | Table I entered, the text value quoted in `notes` | `2026-12-30_S087/` |
+| S087 | Table I footnote a against the text | the footnote says the data of Figures 1 and 2 were treated; the text says each figure shows one determination and the table gives means of two sets | n = 2 entered, as the text says | as above |
 
 ## B. Labels, notation and sign conventions
 
@@ -559,4 +561,4 @@ Slips that affect neither a number nor a convention (misspelled variant or organ
 unbalanced brackets, duplicated or misdated references, stray manuscript sentences) are recorded in the individual
 reports and are not listed here; neither are differences between a source and external databases (UniProt, RCSB).
 
-Status: compiled on 14 December 2026 from the curation records up to S081; S082 and S083 added on 20 December 2026, S084 and S085 on 30 December 2026.
+Status: compiled on 14 December 2026 from the curation records up to S081; S082 and S083 added on 20 December 2026, S084, S085 and S087 on 30 December 2026.

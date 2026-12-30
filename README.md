@@ -7,8 +7,8 @@ source. It is the data basis of
 deciding from open data and stated rules what the measurements say about hydrogen tunnelling
 in enzymes.
 
-**Status:** usable now and still growing. Every row passes the validation script on each change, and 856 of
-the 860 isotope effects are verified by two readings. There is no numbered release yet: if you use the data, give
+**Status:** usable now and still growing. Every row passes the validation script on each change, and 860 of
+the 864 isotope effects are verified by two readings. There is no numbered release yet: if you use the data, give
 the date or the commit you used. The data note, in all its versions, is
 [doi:10.5281/zenodo.24116484](https://doi.org/10.5281/zenodo.24116484); version 1 describes the state of
 10 November 2026.
@@ -19,12 +19,12 @@ State of 30 December 2026. `python3 tools/summary.py` prints the current figures
 
 | | number | detail |
 |---|---|---|
-| enzyme entries | 152 | 51 wild type, 101 variants and other forms (mutants, isotopically heavy enzymes, glycoforms) |
-| hydrogen-transfer steps | 192 | 87 hydride, 39 hydrogen atom, 29 proton-coupled electron transfer, 28 proton, 9 not assigned |
-| isotope effects at one temperature | 860 | 658 H/D, 106 H/T, 96 D/T; 775 primary, 47 secondary, 33 solvent, 5 other; 718 observed, 142 intrinsic; 0 to 80 °C; 1 entered as the reciprocal of a printed heavy/light ratio (rule 17) |
+| enzyme entries | 153 | 52 wild type, 101 variants and other forms (mutants, isotopically heavy enzymes, glycoforms) |
+| hydrogen-transfer steps | 194 | 87 hydride, 39 hydrogen atom, 29 proton-coupled electron transfer, 30 proton, 9 not assigned |
+| isotope effects at one temperature | 864 | 662 H/D, 106 H/T, 96 D/T; 779 primary, 47 secondary, 33 solvent, 5 other; 721 observed, 143 intrinsic; 0 to 80 °C; 1 entered as the reciprocal of a printed heavy/light ratio (rule 17) |
 | temperature series | 222 | 140 H/D, 55 H/T, 27 D/T; isotope effect on the Arrhenius prefactor and difference of activation energies |
 | rate constants | 465 | light and heavy isotope at one temperature |
-| primary sources | 82 | each value with DOI, place in the source and the number as printed |
+| primary sources | 83 | each value with DOI, place in the source and the number as printed |
 
 Among the enzymes: soybean and other lipoxygenases, dihydrofolate reductases, thymidylate synthases, alcohol
 dehydrogenases, morphinone and PETN reductase, aromatic amine and methylamine dehydrogenase, cytochromes P450,
