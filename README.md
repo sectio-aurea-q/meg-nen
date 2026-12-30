@@ -7,29 +7,29 @@ source. It is the data basis of
 deciding from open data and stated rules what the measurements say about hydrogen tunnelling
 in enzymes.
 
-**Status:** usable now and still growing. Every row passes the validation script on each change, and 853 of
-the 857 isotope effects are verified by two readings. There is no numbered release yet: if you use the data, give
+**Status:** usable now and still growing. Every row passes the validation script on each change, and 855 of
+the 859 isotope effects are verified by two readings. There is no numbered release yet: if you use the data, give
 the date or the commit you used. The data note, in all its versions, is
 [doi:10.5281/zenodo.24116484](https://doi.org/10.5281/zenodo.24116484); version 1 describes the state of
 10 November 2026.
 
 ## At a glance
 
-State of 20 December 2026. `python3 tools/summary.py` prints the current figures.
+State of 30 December 2026. `python3 tools/summary.py` prints the current figures.
 
 | | number | detail |
 |---|---|---|
-| enzyme entries | 150 | 49 wild type, 101 variants and other forms (mutants, isotopically heavy enzymes, glycoforms) |
-| hydrogen-transfer steps | 189 | 87 hydride, 39 hydrogen atom, 29 proton-coupled electron transfer, 25 proton, 9 not assigned |
-| isotope effects at one temperature | 857 | 655 H/D, 106 H/T, 96 D/T; 772 primary, 47 secondary, 33 solvent, 5 other; 715 observed, 142 intrinsic; 0 to 80 °C |
+| enzyme entries | 151 | 50 wild type, 101 variants and other forms (mutants, isotopically heavy enzymes, glycoforms) |
+| hydrogen-transfer steps | 191 | 87 hydride, 39 hydrogen atom, 29 proton-coupled electron transfer, 27 proton, 9 not assigned |
+| isotope effects at one temperature | 859 | 657 H/D, 106 H/T, 96 D/T; 774 primary, 47 secondary, 33 solvent, 5 other; 717 observed, 142 intrinsic; 0 to 80 °C |
 | temperature series | 222 | 140 H/D, 55 H/T, 27 D/T; isotope effect on the Arrhenius prefactor and difference of activation energies |
 | rate constants | 465 | light and heavy isotope at one temperature |
-| primary sources | 80 | each value with DOI, place in the source and the number as printed |
+| primary sources | 81 | each value with DOI, place in the source and the number as printed |
 
 Among the enzymes: soybean and other lipoxygenases, dihydrofolate reductases, thymidylate synthases, alcohol
 dehydrogenases, morphinone and PETN reductase, aromatic amine and methylamine dehydrogenase, cytochromes P450,
 aromatic amino acid hydroxylases, formate dehydrogenase, glucose, choline, galactose and aryl-alcohol oxidase,
-copper amine oxidase, monoamine oxidase B, peptidylglycine monooxygenase, ferredoxin-NADP+ reductases, methylmalonyl-CoA mutase.
+copper amine oxidase, monoamine oxidase B, peptidylglycine monooxygenase, ferredoxin-NADP+ reductases, triosephosphate isomerase, methylmalonyl-CoA mutase.
 
 ## Contents
 

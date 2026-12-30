@@ -469,6 +469,9 @@ Listed for completeness; in each case the collection holds the unrounded or the 
 | S082 | Methods against Table 2 | errors of kobsHT and kobsDT "estimated below ±10%"; Table 2 prints 38.6 ± 5.9 s−1 and 0.38 ± 0.06 s−1 | error_type not_stated (M0851–M0856) | as above |
 | S083 Lans et al. 2010 | section 4.3 | H/D effect "∼10" at 279 K and 11.6 for 278.35–290.35 K, a range that contains 279 K | "∼10" entered at 279 K (M0857); 11.6 quoted in notes of T0222 | `2026-12-20_S083/` |
 | S083 | section 4.3 | AH/AD from the printed prefactors 4.40 × 10^10 / 3.51 × 10^9 = 12.54; printed 12.51 | entered as printed (T0222) | as above |
+| S085 Nickbarg and Knowles 1988 | Table IV footnote a against the table | "p/x is 0.46 ± 0.003"; the cells give 0.0074/0.161 = 0.046 | not entered | `2026-12-30_S085/` |
+| S085 | Table III footnotes against Table V | A8′ 0.47 and 0.54 in the footnotes; A8′ = 0.71 ± 0.01 in Table V | not entered | as above |
+| S085 | p. 5940 against Table II footnote c | activity assay at pH 7.6; steady-state parameters and all later experiments at pH 7.5 | pH 7.5 entered (M0858, M0859) | as above |
 
 ## B. Labels, notation and sign conventions
 
@@ -554,4 +557,4 @@ Slips that affect neither a number nor a convention (misspelled variant or organ
 unbalanced brackets, duplicated or misdated references, stray manuscript sentences) are recorded in the individual
 reports and are not listed here; neither are differences between a source and external databases (UniProt, RCSB).
 
-Status: compiled on 14 December 2026 from the curation records up to S081; S082 and S083 added on 20 December 2026.
+Status: compiled on 14 December 2026 from the curation records up to S081; S082 and S083 added on 20 December 2026, S085 on 30 December 2026.

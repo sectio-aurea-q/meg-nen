@@ -3,6 +3,17 @@
 What changed in MEG-NEN, newest first. Times are Central European Time. Every second reading, comparison and
 decision is kept in `curation/`.
 
+## 2026-12-30 12:15
+- New source S085 (Nickbarg and Knowles 1988, Biochemistry 27, 5939–5947, doi:10.1021/bi00416a018): triosephosphate
+  isomerase of bakers' yeast expressed in Escherichia coli, wild type. 1 enzyme and 2 steps added (one per direction);
+  2 isotope effects (M0858, M0859: kcatH/kcatD 3.4 ± 0.1 with [1(R)-2H]dihydroxyacetone phosphate and 1.6 ± 0.1 with
+  [2-2H]glyceraldehyde 3-phosphate, 30 °C, pH 7.5), from two readings, the second blind, equal in every value. The
+  tritium partition data and the composite parameters of the paper are not entered. Read from a paper copy
+  (interlibrary loan). Record: `curation/2026-12-30_S085/`.
+- SOURCE_INCONSISTENCIES.md: three items of S085 added.
+- README "At a glance" updated: the collection holds 151 enzyme entries, 191 steps, 859 isotope effects, 222
+  temperature series, 465 rate constants and 81 primary sources.
+
 ## 2026-12-20 20:00
 - New source S083 (Lans et al. 2010, J. Phys. Chem. B 114, 3368–3379, doi:10.1021/jp912034m): ferredoxin-NADP+
   reductase of Anabaena, variant Tyr303Ser, reduction by NADPH and NADPD in the stopped flow. 1 enzyme and 1 step
