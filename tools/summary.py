@@ -33,6 +33,8 @@ print(f"                         ({counts(meas, 'kie_type')})")
 print(f"                         ({counts(meas, 'kind')})")
 print(f"                         {min(kelvin) - 273.15:.0f} to {max(kelvin) - 273.15:.0f} degrees C; "
       f"{verified} verified by two readings")
+r17 = sum(1 for r in meas if r["printed_ratio"])
+print(f"                         {r17} entered as the reciprocal of a printed heavy/light ratio (rule 17)")
 print(f"temperature series  {len(temp)}  ({counts(temp, 'isotopes')})")
 print(f"rate constants      {len(rates)}")
 print(f"primary sources     {len(sources)}")

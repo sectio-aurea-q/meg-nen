@@ -104,7 +104,7 @@ changes across the variants of the same enzyme).
 **Before you compare numbers, look at four columns.** `kind` says whether an effect is observed or intrinsic;
 `quantity` whether it was measured on kcat, on kcat/KM or in a single turnover; `kie_type` whether it is primary,
 secondary or a solvent effect; `value_origin` whether the number is a measured ratio, was corrected, was combined from other
-effects, comes from the fit of a temperature series or was extrapolated. Effects that differ in these are not the same quantity. Conditions (`pH`, `temperature_K`, `conditions`) are
+effects, comes from the fit of a temperature series or was extrapolated. Effects that differ in these are not the same quantity. A row with a `printed_ratio` was printed by its source heavy over light and is entered as the reciprocal (CURATION.md rule 17); leave such rows out with one filter if you want printed numbers only. Conditions (`pH`, `temperature_K`, `conditions`) are
 given as the source states them.
 
 **Check a number yourself.** Every row carries `doi`, `location` (table, figure caption or page) and `as_printed`

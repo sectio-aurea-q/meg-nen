@@ -9,7 +9,7 @@ HEADERS = {
     'enzymes.csv': 'enzyme_id,name,ec,organism,uniprot,variant,pdb,status,notes',
     'steps.csv': 'step_id,enzyme_id,substrate,donor,acceptor,transfer,status,notes',
     'measurements.csv': 'meas_id,step_id,labelled_position,kie_type,isotopes,quantity,method,kind,'
-                        'value,error,error_type,n_measurements,temperature_K,pH,conditions,pressure_bar,cosolvent,heavy_other,heavy_solvent,oxygen,value_origin,doi,location,as_printed,'
+                        'value,error,error_type,n_measurements,temperature_K,pH,conditions,pressure_bar,cosolvent,heavy_other,heavy_solvent,oxygen,value_origin,printed_ratio,doi,location,as_printed,'
                         'extracted_by,checked_by,status,notes',
     'temperature.csv': 'temp_id,step_id,labelled_position,kie_type,isotopes,quantity,method,kind,'
                        'T_min_K,T_max_K,n_temperatures,AH_AX,AH_AX_error,dEa_kcal,dEa_error,'
@@ -44,6 +44,29 @@ def err(table, row, msg):
 def oxygen(table, row, r):
     if not OXYGEN.match(r['oxygen'].strip()):
         err(table, row, f"oxygen {r['oxygen']!r} must be empty, 'saturating', 'air', 'anaerobic', 'nd' or a concentration in mM (rule 15)")
+
+
+RULE17 = 'reciprocal of a printed heavy/light ratio (rule 17)'
+
+
+def printed_ratio(table, row, r):
+    pr = r['printed_ratio'].strip()
+    marked = RULE17 in r['notes']
+    if not pr:
+        if marked:
+            err(table, row, 'notes name rule 17 but printed_ratio is empty')
+        return
+    try:
+        ratio, value = float(pr), float(r['value'])
+    except ValueError:
+        err(table, row, f'printed_ratio {pr!r} is not a number (rule 17)')
+        return
+    if ratio <= 0:
+        err(table, row, 'printed_ratio must be above 0 (rule 17)')
+    elif abs(value * ratio - 1) > 0.001:
+        err(table, row, f'value {value} is not the reciprocal of printed_ratio {ratio} within 0.001 (rule 17)')
+    if not marked:
+        err(table, row, f'a row with a printed_ratio must carry the words {RULE17!r} in notes')
 
 
 def load(name):
@@ -160,6 +183,7 @@ for name, key in (('measurements.csv', 'meas_id'), ('temperature.csv', 'temp_id'
             number(name, i, r, 'error', 0)
             error_fields(name, i, r)
             allowed(name, i, r, 'value_origin')  # rule 14
+            printed_ratio(name, i, r)  # rule 17
             number(name, i, r, 'temperature_K', 200, 400, required=True)
         else:
             lo = number(name, i, r, 'T_min_K', 200, 400)

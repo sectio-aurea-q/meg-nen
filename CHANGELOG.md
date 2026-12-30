@@ -3,6 +3,15 @@
 What changed in MEG-NEN, newest first. Times are Central European Time. Every second reading, comparison and
 decision is kept in `curation/`.
 
+## 2026-12-30 13:30
+- New rule 17 in CURATION.md (printed heavy-over-light ratios): an isotope effect that a source prints only as the
+  rate with the heavy isotope relative to that with the light one is entered as its reciprocal, to four significant
+  figures, with the printed ratio kept in `as_printed` and in the new column `printed_ratio` of `measurements.csv`
+  (empty in all 859 existing rows). Rule 4 and SCHEMA.md name the exception; `tools/validate.py` checks the
+  reciprocal, `tools/summary.py` counts such rows. The rule was written on the occasion of a source whose value was
+  known, which the rule text says; the draft, a summary of two reviews, the adopted text and a keyword search of the
+  earlier records are in `curation/2026-12-30_rule17/`. No row has been entered under the rule.
+
 ## 2026-12-30 12:15
 - New source S085 (Nickbarg and Knowles 1988, Biochemistry 27, 5939–5947, doi:10.1021/bi00416a018): triosephosphate
   isomerase of bakers' yeast expressed in Escherichia coli, wild type. 1 enzyme and 2 steps added (one per direction);
