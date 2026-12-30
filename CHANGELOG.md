@@ -3,6 +3,18 @@
 What changed in MEG-NEN, newest first. Times are Central European Time. Every second reading, comparison and
 decision is kept in `curation/`.
 
+## 2026-12-30 17:30
+- New source S084 (Malaisse et al. 1990, Mol. Cell. Biochem. 93, 153–165, doi:10.1007/BF00226187): phosphoglucoisomerase
+  of yeast with D-glucose 6-phosphate. 1 enzyme and 1 step added; 1 isotope effect (M0860), the first row entered under
+  rule 17: the source prints the maximal velocity with D-[2-2H]glucose 6-phosphate as 38 % of that with the unlabelled
+  ester (37 °C, pH 7.8), entered as `printed_ratio` 0.38 and `value` 2.632, without an error. Both readings, the second
+  blind, had found the printed ratio and entered no row before the rule existed; the author compared the printed
+  numbers with the pages. The tritium data and the transfer percentages of the paper are not entered. Read from a paper
+  copy (interlibrary loan). Record: `curation/2026-12-30_S084/`; the row is listed in `curation/2026-12-30_rule17/`.
+- SOURCE_INCONSISTENCIES.md: two items of S084 added.
+- README "At a glance" updated: the collection holds 152 enzyme entries, 192 steps, 860 isotope effects (one of them
+  under rule 17), 222 temperature series, 465 rate constants and 82 primary sources.
+
 ## 2026-12-30 13:30
 - New rule 17 in CURATION.md (printed heavy-over-light ratios): an isotope effect that a source prints only as the
   rate with the heavy isotope relative to that with the light one is entered as its reciprocal, to four significant

@@ -5,8 +5,7 @@ Source S084 (Malaisse, Malaisse-Lagae, Liemans, Ottinger, Willem, Mol. Cell. Bio
 doi:10.1007/BF00226187), read on 30 December 2026 in two readings, the second blind. Both readings found that the
 source prints its deuterium effect on the maximal velocity of yeast phosphoglucoisomerase only heavy over light
 ("38% of that found with the hydrogen-containing ester", p. 156; relative Vmax 0.38, Table 2; 37 °C, pH 7.8), and both
-entered no row under rules 1–16. The two readings as they stood before the rule are in `curation/2026-12-30_S084/`
-once that source is entered; until then they are kept by the author.
+entered no row under rules 1–16. The two readings as they stood before the rule are in `curation/2026-12-30_S084/`.
 
 ## Files
 - `rule17_draft.md`: the draft as given to the reviewers.
@@ -67,5 +66,14 @@ reading wrote down.
 - The other hits are not ratios of this kind ("reciprocal of 8–9" as a hypothetical value in S029–S033; partition and
   fractionation parameters in S085).
 
+## Commits
+The rule, the column `printed_ratio` and this record entered the repository in commit 9e2ec03 of 30 December 2026. The
+message of that commit names source S085 by mistake; its content is the rule. The first row under the rule follows in
+a later commit.
+
 ## Rows entered under rule 17
 None at the time the rule was adopted.
+
+| meas_id | source | printed ratio | value | entered | value known before the rule was written |
+|---|---|---|---|---|---|
+| M0860 | S084 | 0.38 (38 %) | 2.632 | 30 December 2026, in a commit after that of the rule | yes |

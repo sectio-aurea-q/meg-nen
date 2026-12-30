@@ -1,0 +1,2 @@
+enzyme_id,name,ec,organism,uniprot,variant,pdb,status,notes
+PGI_YEAST_WT,phosphoglucoisomerase (glucose-6-phosphate isomerase),5.3.1.9,yeast (species not stated),,WT,,verified,"S084; ""Yeast hexokinase (EC 2.7.1.1) and phosphoglucoisomerase (EC 5.3.1.9) ... purchased from Boehringer Mannheim (F.R.G.)"" (p. 154), ""yeast phosphoglucoisomerase"" (Summary); EC 5.3.1.9 is printed in the source; the species of yeast, an accession and a PDB entry are not in the source; commercial preparation, taken as wild type (the source does not say so)"

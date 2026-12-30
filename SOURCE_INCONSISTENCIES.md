@@ -472,6 +472,8 @@ Listed for completeness; in each case the collection holds the unrounded or the 
 | S085 Nickbarg and Knowles 1988 | Table IV footnote a against the table | "p/x is 0.46 ± 0.003"; the cells give 0.0074/0.161 = 0.046 | not entered | `2026-12-30_S085/` |
 | S085 | Table III footnotes against Table V | A8′ 0.47 and 0.54 in the footnotes; A8′ = 0.71 ± 0.01 in Table V | not entered | as above |
 | S085 | p. 5940 against Table II footnote c | activity assay at pH 7.6; steady-state parameters and all later experiments at pH 7.5 | pH 7.5 entered (M0858, M0859) | as above |
+| S084 Malaisse et al. 1990 | Table 2 against Table 1 and methods | 0.23 for the tritiated ester stands under "Vmax (relative)"; it comes from velocities at one substrate concentration (10 µM; Km 0.44 mM) | not entered | `2026-12-30_S084/` |
+| S084 | pp. 158, 163, 164 | tritium loss to water in H2O given as 48.9 % (from 51.1 %), "49%" and "at least 47%" | not entered | as above |
 
 ## B. Labels, notation and sign conventions
 
@@ -557,4 +559,4 @@ Slips that affect neither a number nor a convention (misspelled variant or organ
 unbalanced brackets, duplicated or misdated references, stray manuscript sentences) are recorded in the individual
 reports and are not listed here; neither are differences between a source and external databases (UniProt, RCSB).
 
-Status: compiled on 14 December 2026 from the curation records up to S081; S082 and S083 added on 20 December 2026, S085 on 30 December 2026.
+Status: compiled on 14 December 2026 from the curation records up to S081; S082 and S083 added on 20 December 2026, S084 and S085 on 30 December 2026.
